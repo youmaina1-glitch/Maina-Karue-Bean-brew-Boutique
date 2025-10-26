@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title> Bean Boutique </title> 
+  <meta name="description" content="Bean Boutique - Coffee, equipment, and experiences for coffee lovers.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand"> <span>Bean Boutique</span></div>
+    <nav class="nav">
+     <a href="index.html">Home</a>
+      <a href="coffee.html">Coffee Selection</a>
+      <a href="equipment.html">Equipments</a>
+      <a href="events.html">Events</a>
+      <a href="offers.html">Offers</a>
+      <a href="#cart" id="cartLink">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+        <!-- floating boxes -->
+        <!-- floating boxes -->
+        <div class="floating-grid">
+          <div class="float">
+            <h4>Deluxe Quality</h4>
+            <p>Only top-grade beans harvested with care.</p>
+          </div>
+          <div class="float">
+            <h4>Award Winning</h4>
+            <p>Recognized for the taste and cost-friendly prices.</p>
+          </div>
+          <div class="float">
+            <h4>Fast Delivery</h4>
+            <p>Quick delivery within the shop area— fresh and on time.</p>
+          </div>
+        </div>
+
+
+ <!-- Coffee selection -->
+  <section id="coffee's" class="section coffee-selection">
+    <div class="container">
+      <h2>Coffee Selection</h2>
+      <div class="products">
+        <!-- product card: Brewed Coffee -->
+        <div class="product">
+          <img src="Images/brewedcoffee.jpg" alt="Brewed Coffee">
+          <div class="product-info">
+            <h3>Brewed Coffee</h3>
+            <p>Brewed to fragrance</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>200</span></div>
+              <button class="btn small" onclick="addToCart('Brewed Coffee',200)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Caramel Latte-->
+       <div class="product">
+          <img src="Images/caramellatte.jpg" alt="Caramel Latte">
+          <div class="product-info">
+            <h3>Caramel Latte</h3>
+            <p>Soothed with caremel to spice up the taste</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>350</span></div>
+              <button class="btn small" onclick="addToCart('Caramel Latte',350)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Espresso -->
+       <div class="product">
+          <img src="Images/espresso.jpg" alt="Espresso">
+          <div class="product-info">
+            <h3>Espresso</h3>
+            <p>A quick drink to brighten your morning</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>250</span></div>
+              <button class="btn small" onclick="addToCart('Espresso',250)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Iced Mocha -->
+       <div class="product">
+          <img src="Images/icedcoffee.jpg" alt="Iced Mocha">
+          <div class="product-info">
+            <h3>Iced Mocha</h3>
+            <p>A chilly drink to cool down the heat</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>400</span></div>
+              <button class="btn small" onclick="addToCart('Iced Mocha',400)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="coffee" class="section coffee-selection">
+    <div class="container">
+      <div class="products">
+        <!-- product card: Iced Coffee -->
+        <div class="product">
+          <img src="Images/icedcoffee.jpg" alt="Iced Coffee">
+          <div class="product-info">
+            <h3>Iced Coffee</h3>
+            <p>Chill enough just for your liking</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>250</span></div>
+              <button class="btn small" onclick="addToCart('Iced coffee',250)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Iced Macchiato-->
+        <div class="product">
+          <img src="Images/icedmacchiato.jpg" alt="Iced Macchiato">
+          <div class="product-info">
+            <h3>Iced Macchiato</h3>
+            <p>Rich & cool — tasty finish.</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>500</span></div>
+              <button class="btn small" onclick="addToCart('Iced Macchiato',500)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Latte -->
+        <div class="product">
+          <img src="Images/latte.jpg" alt="Latte">
+          <div class="product-info">
+            <h3>Latte</h3>
+            <p>Tea-like clarity.</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>400</span></div>
+              <button class="btn small" onclick="addToCart('Latte',400)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brewed Coffee -->
+        <div class="product">
+          <img src="Images/Coffee6.jpg" alt="Brewed Coffee">
+          <div class="product-info">
+            <h3>Brewed Coffee</h3>
+            <p>Brewed to your liking</p>
+            <div class="price-add">
+              <div class="price">Ksh <span>200</span></div>
+              <button class="btn small" onclick="addToCart('Brewed Coffee',200)">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+ 
+  
+      <div class="register">
+        <h3>Register for an Coffee</h3>
+        <form id="registerForm">
+          <div class="form-row">
+            <input type="text" id="firstName" placeholder="First name" required>
+            <input type="text" id="lastName" placeholder="Last name" required>
+          </div>
+          <input type="email" id="email" placeholder="Email" required>
+          <button type="submit" class="btn">Register</button>
+        </form>
+        <p id="reg-msg" class="muted"></p>
+      </div>
+
+ 
+
+  <!-- Cart area (modal-like) -->
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-content">
+      <button class="close" onclick="toggleCart()">✕</button>
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <div>Total: Ksh <span id="cartTotal">0</span></div>
+        <button class="btn" onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Bean Boutique </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
